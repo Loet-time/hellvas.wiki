@@ -1,0 +1,1 @@
+# [![Tests](https://github.com/discourse/discourse/actions/workflows/tests.yml/badge.svg?event=page_build)](https://github.com/discourse/discourse/actions/workflows/tests.yml)
